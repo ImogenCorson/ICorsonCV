@@ -1,3 +1,4 @@
+/*
 .app {
   font-family: 'Poppins', sans-serif;
   line-height: 1.5;
@@ -21,6 +22,56 @@
   --clr-fg-alt: #FFFFFF;
   --clr-primary: #D5A69C;
   --shadow: rgba(0, 0, 0, 0.25) 0px 10px 36px 0px;
+}
+*/
+
+.app {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.5;
+  color: var(--clr-fg);
+  background-color: var(--clr-bg);
+
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+}
+
+/* Light theme */
+.light {
+  --clr-bg: #FDFBF9;
+  --clr-bg-alt: #F0E5E0;
+  --clr-fg: #493B38;
+  --clr-fg-alt: #493B38;
+  --clr-primary: #B9857D;
+  --shadow: rgba(73, 59, 56, 0.12) 0px 7px 29px 0px;
+
+  /* Background shapes */
+  --shape-1: #E9D5CF;
+  --shape-2: #D5B6AE;
+  --shape-3: #C69B91;
+  --shape-4: #B9857D;
+}
+
+/* Dark theme */
+.dark {
+  --clr-bg: #302725;
+  --clr-bg-alt: #493833;
+  --clr-fg: #F0E5E0;
+  --clr-fg-alt: #FFFFFF;
+  --clr-primary: #D5A69C;
+  --shadow: rgba(0, 0, 0, 0.25) 0px 10px 36px 0px;
+
+  /* Background shapes */
+  --shape-1: #493833;
+  --shape-2: #71504B;
+  --shape-3: #986C63;
+  --shape-4: #B9857D;
+}
+
+/* Keep all page content above the background */
+.app > *:not(.background-art) {
+  position: relative;
+  z-index: 1;
 }
 
 /* Previous colour scheme - kept for reference
