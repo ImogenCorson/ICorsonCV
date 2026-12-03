@@ -7,19 +7,19 @@
 
 .light {
   --clr-bg: #fcfcfc;
-  --clr-bg-alt: #f2dfe2;
-  --clr-fg: #49343C;
-  --clr-fg-alt: #49343C;
-  --clr-primary: #c18491;
-  --shadow: rgba(73, 52, 60, 0.15) 0px 7px 29px 0px;
+  --clr-bg-alt: #dce8df;
+  --clr-fg: #263d33;
+  --clr-fg-alt: #263d33;
+  --clr-primary: #789b87;
+  --shadow: rgba(38, 61, 51, 0.15) 0px 7px 29px 0px;
 }
 
 .dark {
-  --clr-bg: #30252b;
-  --clr-bg-alt: #49343c;
-  --clr-fg: #f2dfe2;
+  --clr-bg: #263d33;
+  --clr-bg-alt: #354d41;
+  --clr-fg: #dce8df;
   --clr-fg-alt: #ffffff;
-  --clr-primary: #d99ba8;
+  --clr-primary: #a5c3ae;
   --shadow: rgba(0, 0, 0, 0.2) 0px 10px 36px 0px;
 }
 
