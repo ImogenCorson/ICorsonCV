@@ -6,7 +6,7 @@ const header = {
 
 const about = {
   // all the properties are optional - can be left empty or deleted
-  image: 'Imogen Corson.png',
+  picture: 'Imogen Corson.png',
   name: 'Imogen Corson',
   role: 'Full Stack Data Engineer',
   description:
