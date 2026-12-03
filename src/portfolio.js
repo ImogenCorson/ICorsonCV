@@ -9,9 +9,8 @@ const about = {
   name: 'Imogen Corson',
   role: 'Full Stack Data Engineer',
   picture: 'https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png',
-
   description:
-    'Adipisicing sit fugit ullam unde aliquid sequi Facilis soluta facilis perspiciatis corporis nulla aspernatur. Autem eligendi rerum delectus modi quisquam? Illo ut quasi nemo ipsa cumque perspiciatis! Maiores minima consectetur.',
+    'Motivated, adventurous and articulate professional',
   resume: 'https://Imogen-Corson-CV.netlify.app/',
   social: {
     linkedin: 'https://www.linkedin.com/in/imogen-corson-846979106/',
