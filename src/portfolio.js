@@ -8,7 +8,7 @@ const about = {
   // all the properties are optional - can be left empty or deleted
   name: 'Imogen Corson',
   role: 'Full Stack Data Engineer',
-  picture: 'https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png',
+  picture: 'public/Imogen Corson.PNG',
   description:
     'Motivated, adventurous and articulate professional',
   resume: 'https://Imogen-Corson-CV.netlify.app/',
