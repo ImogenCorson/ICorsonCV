@@ -58,7 +58,7 @@ const skills = [
   'Apache Spark',
   'Jira',
   'Confluence',
-  'Material UI',
+  'Agile Project Leadership',
   'Git',
   'CI/CD',
   'WordPress',
