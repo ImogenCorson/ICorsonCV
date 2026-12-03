@@ -52,8 +52,8 @@ const projects = [
 const skills = [
   // skills can be added or removed
   // if there are no skills, Skills section won't show up
-  'HTML',
-  'CSS',
+  'SQL',
+  'Python',
   'JavaScript',
   'TypeScript',
   'React',
@@ -62,8 +62,8 @@ const skills = [
   'Material UI',
   'Git',
   'CI/CD',
-  'Jest',
-  'Enzyme',
+  'WordPress',
+  'SEO',
 ]
 
 const contact = {
