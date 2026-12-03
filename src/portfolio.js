@@ -6,7 +6,7 @@ const header = {
 
 const about = {
   // all the properties are optional - can be left empty or deleted
-  picture: process.env.PUBLIC_URL + '/images/Imogen Corson.png',
+picture: `${process.env.PUBLIC_URL}/images/Imogen Corson.png',
   name: 'Imogen Corson',
   role: 'Full Stack Data Engineer',
   description:
