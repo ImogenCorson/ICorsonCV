@@ -11,11 +11,7 @@ const About = () => {
       <div className='about__header'>
         {picture && (
           <img
-            src={
-              picture.startsWith('http')
-                ? picture
-                : `${process.env.PUBLIC_URL}/images/${picture}`
-            }
+            src={picture}
             alt={name}
             className='about__picture'
           />
