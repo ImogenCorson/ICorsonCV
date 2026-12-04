@@ -63,6 +63,7 @@ const skills = [
   'CI/CD',
   'WordPress',
   'SEO',
+  'IntelliJ IDEA',
 ]
 
 const contact = {
