@@ -20,7 +20,7 @@ const About = () => {
     <div className='about__intro'>
       {name && (
         <h1>
-          Hello, i'm <span className='about__name'>{name}.</span>
+          Hello, I'm <span className='about__name'>{name}.</span>
         </h1>
       )}
 
