@@ -1,6 +1,6 @@
 import './Background.css'
 
-const Background = () => {
+const Background = () => (
   return (
     <div className='background-art' aria-hidden='true'>
       <svg
@@ -53,6 +53,6 @@ const Background = () => {
       </svg>
     </div>
   )
-}
+)
 
 export default Background
