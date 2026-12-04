@@ -36,6 +36,11 @@
   min-height: 100vh;
 }
 
+.app > *:not(.background-art) {
+  position: relative;
+  z-index: 1;
+}
+
 /* Light theme */
 .light {
   --clr-bg: #FDFBF9;
