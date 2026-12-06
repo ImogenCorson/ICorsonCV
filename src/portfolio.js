@@ -64,6 +64,7 @@ const skills = [
   'WordPress',
   'SEO',
   'IntelliJ IDEA',
+  'Excel',
 ]
 
 const contact = {
