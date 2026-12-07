@@ -72,4 +72,4 @@ const contact = {
   email: 'imogencorson@yahoo.co.uk',
 }
 
-export { header, about, experience, skills, contact }
+export { header, about, projects, experience, skills, contact }
