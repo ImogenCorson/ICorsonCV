@@ -1,0 +1,80 @@
+.experience__timeline {
+  max-width: 800px;
+  margin: 0 auto;
+  border-left: 2px solid var(--clr-primary);
+  padding-left: 2rem;
+}
+
+.experience__item {
+  position: relative;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  background-color: var(--clr-bg-alt);
+  box-shadow: var(--shadow);
+  border-radius: 8px;
+}
+
+.experience__item::before {
+  content: '';
+  position: absolute;
+  left: calc(-2rem - 9px);
+  top: 1.5rem;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--clr-primary);
+}
+
+.experience__date {
+  color: var(--clr-primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.experience__role {
+  color: var(--clr-fg-alt);
+  margin-bottom: 0.3rem;
+}
+
+.experience__company {
+  color: var(--clr-fg);
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.experience__description {
+  line-height: 1.7;
+}
+
+.experience__stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  list-style: none;
+}
+
+.experience__stack-item {
+  padding: 0.3rem 0.8rem;
+  background-color: var(--clr-bg);
+  color: var(--clr-primary);
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .experience__timeline {
+    margin-left: 0.5rem;
+    padding-left: 1rem;
+  }
+
+  .experience__item {
+    padding: 1rem;
+  }
+
+  .experience__item::before {
+    left: calc(-1rem - 9px);
+  }
+}
