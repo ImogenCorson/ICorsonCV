@@ -15,16 +15,10 @@ const Experience = () => {
 
             <div className='experience__header'>
 
-              {/* Temporary logo test */}
               <img
                 src={job.logo}
                 alt={`${job.company} logo`}
                 className='experience__logo'
-                style={{
-                  width: '55px',
-                  height: '55px',
-                  border: '2px solid red',
-                }}
               />
 
               <div className='experience__heading'>
