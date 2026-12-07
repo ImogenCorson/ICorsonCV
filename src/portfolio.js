@@ -23,6 +23,7 @@ const experience = [
     id: 'role-1',
     role: 'Full Stack Data Engineer',
     company: 'Company Name',
+    logo: `${process.env.PUBLIC_URL}/logos/HSBC-logo.png`,
     date: 'Start Date – Present',
     description:
       'Add a description of your current role here.',
@@ -32,6 +33,7 @@ const experience = [
     id: 'role-2',
     role: 'Previous Job Title',
     company: 'Company Name',
+    logo: `${process.env.PUBLIC_URL}/logos/FDM-logo.png`,
     date: 'Start Date – End Date',
     description:
       'Add a description of your previous role here.',
