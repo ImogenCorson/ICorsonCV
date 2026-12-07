@@ -13,11 +13,30 @@ const Experience = () => {
           <article className='experience__item' key={job.id}>
             <p className='experience__date'>{job.date}</p>
 
-            <h3 className='experience__role'>{job.role}</h3>
+            <div className='experience__header'>
 
-            <h4 className='experience__company'>
-              {job.company}
-            </h4>
+              {/* Temporary logo test */}
+              <img
+                src={job.logo}
+                alt={`${job.company} logo`}
+                className='experience__logo'
+                style={{
+                  width: '55px',
+                  height: '55px',
+                  border: '2px solid red',
+                }}
+              />
+
+              <div className='experience__heading'>
+                <h3 className='experience__role'>
+                  {job.role}
+                </h3>
+
+                <h4 className='experience__company'>
+                  {job.company}
+                </h4>
+              </div>
+            </div>
 
             <p className='experience__description'>
               {job.description}
