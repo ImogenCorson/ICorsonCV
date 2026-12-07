@@ -18,7 +18,7 @@ const about = {
   },
 }
 
-const projects = [
+const experience = [
   // projects can be added an removed
   // if there are no projects, Projects section won't show up
   {
@@ -72,4 +72,4 @@ const contact = {
   email: 'imogencorson@yahoo.co.uk',
 }
 
-export { header, about, projects, skills, contact }
+export { header, about, experience, skills, contact }
