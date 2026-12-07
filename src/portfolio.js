@@ -39,6 +39,16 @@ const experience = [
       'Add a description of your previous role here.',
     stack: ['Python', 'SQL'],
   },
+  {
+    id: 'role-3',
+    role: 'Previous Job Title',
+    company: 'Company Name',
+    logo: `${process.env.PUBLIC_URL}/Logos/Kalicube-logo.png`,
+    date: 'Start Date – End Date',
+    description:
+      'Add a description of your previous role here.',
+    stack: ['Python', 'SQL'],
+  },
 ]
 
 const skills = [
