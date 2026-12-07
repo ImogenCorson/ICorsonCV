@@ -19,32 +19,23 @@ const about = {
 }
 
 const experience = [
-  // projects can be added an removed
-  // if there are no projects, Projects section won't show up
   {
-    name: 'HSBC',
+    id: 'role-1',
+    role: 'Full Stack Data Engineer',
+    company: 'Company Name',
+    date: 'Start Date – Present',
     description:
-      'Amet asperiores et impedit aliquam consectetur? Voluptates sed a nulla ipsa officia et esse aliquam',
-    stack: ['SASS', 'TypeScript', 'React'],
-    sourceCode: 'https://github.com',
-    livePreview: 'https://github.com',
+      'Add a description of your current role here.',
+    stack: ['Python', 'SQL', 'React', 'TypeScript'],
   },
   {
-    name: 'Project 2',
+    id: 'role-2',
+    role: 'Previous Job Title',
+    company: 'Company Name',
+    date: 'Start Date – End Date',
     description:
-      'Amet asperiores et impedit aliquam consectetur? Voluptates sed a nulla ipsa officia et esse aliquam',
-    stack: ['SASS', 'TypeScript', 'React'],
-    sourceCode: 'https://github.com',
-    livePreview: 'https://github.com',
-    image: 'https://github.githubassets.com/assets/GitHub-Logo-ee398b662d42.png',
-  },
-  {
-    name: 'Project 3',
-    description:
-      'Amet asperiores et impedit aliquam consectetur? Voluptates sed a nulla ipsa officia et esse aliquam',
-    stack: ['SASS', 'TypeScript', 'React'],
-    sourceCode: 'https://github.com',
-    livePreview: 'https://github.com',
+      'Add a description of your previous role here.',
+    stack: ['Python', 'SQL'],
   },
 ]
 
@@ -72,4 +63,4 @@ const contact = {
   email: 'imogencorson@yahoo.co.uk',
 }
 
-export { header, about, projects, experience, skills, contact }
+export { header, about, experience, skills, contact }
