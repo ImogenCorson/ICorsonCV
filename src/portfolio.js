@@ -10,7 +10,7 @@ const about = {
   name: 'Imogen Corson',
   role: 'Full Stack Data Engineer',
   description:
-    'Motivated, adventurous and articulate professional',
+    'Motivated, adventurous and articulate professional who is confident working in a diverse environment. Happy to work individually or collaboratory as part of a larger team',
   resume: 'https://Imogen-Corson-CV.netlify.app/',
   social: {
     linkedin: 'https://www.linkedin.com/in/imogen-corson-846979106/',
