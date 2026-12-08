@@ -76,7 +76,8 @@ const education = [
     id: 'university',
     type: 'University',
     qualification: 'MSc in Business with Marketing Management',
-    institution: 'Northumbria University',
+    institution: 'Northumbria University'
+    logo: `${process.env.PUBLIC_URL}/Logos/NorthumbriaUniversity-logo.png`,,
     date: '2019 – 2020',
     grade: 'MSc with distinction',
   },
@@ -84,7 +85,8 @@ const education = [
     id: 'university',
     type: 'university',
     qualification: 'BSc (Hons) Environmental Geography',
-    institution: 'University of Stirling',
+    institution: 'University of Stirling'
+    logo: `${process.env.PUBLIC_URL}/Logos/UniOfStirling-logo.png`,,
     date: '2015 – 2019',
   },
 ]
