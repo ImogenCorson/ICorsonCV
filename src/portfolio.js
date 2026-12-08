@@ -22,19 +22,19 @@ const experience = [
   {
     id: 'role-1',
     role: 'Full Stack Data Engineer',
-    company: 'Company Name',
+    company: 'HSBC',
     logo: `${process.env.PUBLIC_URL}/Logos/HSBC-logo.png`,
-    date: 'Start Date – Present',
+    date: 'July 2021 – Present',
     description:
       'Add a description of your current role here.',
     stack: ['Python', 'SQL', 'React', 'TypeScript'],
   },
   {
     id: 'role-2',
-    role: 'Previous Job Title',
-    company: 'Company Name',
+    role: 'Data Engineer',
+    company: 'FDM Group',
     logo: `${process.env.PUBLIC_URL}/Logos/FDM-logo.png`,
-    date: 'Start Date – End Date',
+    date: 'May 2021 – Present',
     description:
       'Add a description of your previous role here.',
     stack: ['Python', 'SQL'],
