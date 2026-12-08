@@ -1,55 +1,31 @@
-/*
-.app {
-  font-family: 'Poppins', sans-serif;
-  line-height: 1.5;
-  color: var(--clr-fg);
-  background-color: var(--clr-bg);
-}
-
-.light {
-  --clr-bg: #FDFBF9;
-  --clr-bg-alt: #F0E5E0;
-  --clr-fg: #493B38;
-  --clr-fg-alt: #493B38;
-  --clr-primary: #B9857D;
-  --shadow: rgba(73, 59, 56, 0.12) 0px 7px 29px 0px;
-}
-
-.dark {
-  --clr-bg: #302725;
-  --clr-bg-alt: #493833;
-  --clr-fg: #F0E5E0;
-  --clr-fg-alt: #FFFFFF;
-  --clr-primary: #D5A69C;
-  --shadow: rgba(0, 0, 0, 0.25) 0px 10px 36px 0px;
-}
-*/
-
 /* Main application styling */
 .app {
   font-family: 'Poppins', sans-serif;
   line-height: 1.5;
   color: var(--clr-fg);
   background-color: var(--clr-bg);
-
   position: relative;
   isolation: isolate;
   min-height: 100vh;
 }
 
+/* Independent background layer */
 .background-layer {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  z-index: -1;
+  z-index: 0;
   pointer-events: none;
   overflow: hidden;
 }
 
-.app > *:not(.background-art) {
+/* Keep page content above the background */
+.page-content {
   position: relative;
   z-index: 1;
+  min-height: 100vh;
+  background-color: transparent;
 }
 
 /* Light theme */
@@ -84,38 +60,14 @@
   --shape-4: #8F343B;
 }
 
-/* Keep all page content above the background */
-.app > *:not(.background-art) {
-  position: relative;
-  z-index: 1;
-}
-
-/* Previous colour scheme - kept for reference
-.light {
-  --clr-bg: #fcfcfc;
-  --clr-bg-alt: #dce8df;
-  --clr-fg: #263d33;
-  --clr-fg-alt: #263d33;
-  --clr-primary: #789b87;
-  --shadow: rgba(38, 61, 51, 0.15) 0px 7px 29px 0px;
-}
-
-.dark {
-  --clr-bg: #263d33;
-  --clr-bg-alt: #354d41;
-  --clr-fg: #dce8df;
-  --clr-fg-alt: #ffffff;
-  --clr-primary: #a5c3ae;
-  --shadow: rgba(0, 0, 0, 0.2) 0px 10px 36px 0px;
-}
-*/
-
+/* Main content */
 main {
   max-width: 1100px;
   width: 95%;
   margin: 0 auto;
 }
 
+/* Sections */
 .section {
   margin-top: 5em;
 }
@@ -131,6 +83,7 @@ main {
   align-items: center;
 }
 
+/* Links */
 .link {
   color: var(--clr-primary);
   padding: 0 0 0.3em 0;
@@ -167,6 +120,7 @@ main {
   color: var(--clr-fg);
 }
 
+/* Buttons */
 .btn {
   display: block;
   cursor: pointer;
@@ -231,6 +185,7 @@ main {
   transform: translateY(-5px);
 }
 
+/* Mobile styling */
 @media (max-width: 600px) {
   .section {
     margin-top: 4em;
