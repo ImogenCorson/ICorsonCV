@@ -47,7 +47,7 @@ const experience = [
     date: 'July 2020 – October 2020',
     description:
       'The unpaid remote apprenticeship role required writing summaries of interviews with digital marketing experts such as Rand Fishkin, Aleyda Solis, Bill Slawski, Ryan Foland and many others. They were very knowledgeable of their field which demanded understanding and research whilst transcribing the podcasts, to create concise summaries. For each podcast Imogen had to create a social media post for Twitter, Facebook and LinkedIn to entice new listeners. Using Wordlift, an entity-based semantics tool, there was also the task of improving rankings in Google and improving each web pages SEO.',
-    stack: ['Python', 'SQL'],
+    stack: ['SEO', 'WordPress', 'Wordlift', 'Transcription', 'Social media management', 'Content creation'],
   },
 ]
 
