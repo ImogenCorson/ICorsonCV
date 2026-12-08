@@ -29,7 +29,6 @@ const getSeasonalMessage = () => {
     }
   }
 
-  // No seasonal message
   return null
 }
 
@@ -47,27 +46,42 @@ const SeasonalMessage = () => {
     return () => clearTimeout(timer)
   }, [message])
 
-  if (!message || !visible) return null
+  if (!message) return null
 
   return (
-    <div className={`seasonal-message ${message.theme}`}>
-      <span className='seasonal-message__emoji' aria-hidden='true'>
-        {message.emoji}
-      </span>
+    <div
+      className={`seasonal-message__wrapper ${
+        visible ? 'is-visible' : 'is-hidden'
+      }`}
+      aria-hidden={!visible}
+    >
+      <div className='seasonal-message__inner'>
+        <div className={`seasonal-message ${message.theme}`}>
 
-      <div className='seasonal-message__content' role='status'>
-        <h3>{message.title}</h3>
-        <p>{message.description}</p>
+          <span
+            className='seasonal-message__emoji'
+            aria-hidden='true'
+          >
+            {message.emoji}
+          </span>
+
+          <div className='seasonal-message__content' role='status'>
+            <h3>{message.title}</h3>
+            <p>{message.description}</p>
+          </div>
+
+          <button
+            type='button'
+            className='seasonal-message__close'
+            onClick={() => setVisible(false)}
+            aria-label='Close seasonal message'
+            disabled={!visible}
+          >
+            &times;
+          </button>
+
+        </div>
       </div>
-
-      <button
-        type='button'
-        className='seasonal-message__close'
-        onClick={() => setVisible(false)}
-        aria-label='Close seasonal message'
-      >
-        &times;
-      </button>
     </div>
   )
 }
