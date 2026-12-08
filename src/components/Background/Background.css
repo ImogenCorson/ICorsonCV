@@ -1,5 +1,5 @@
 .background-art {
-  position: fixed;
+  position: absolute;
   top: 0;
   left: 0;
   width: clamp(180px, 30vw, 340px);
