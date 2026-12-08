@@ -71,6 +71,7 @@ const experience = [
   },
 ]
 
+
 const education = [
   {
     id: 'northumbria',
@@ -80,6 +81,11 @@ const education = [
     logo: `${process.env.PUBLIC_URL}/Logos/NorthumbriaUniversity-logo.png`,
     date: '2019 – 2020',
     grade: 'MSc with distinction',
+    highlights: [
+      'Relevant modules: [Module names]',
+      'Dissertation: [Dissertation title]',
+      'Academic achievements: [Details]',
+    ],
   },
   {
     id: 'stirling',
@@ -88,8 +94,14 @@ const education = [
     institution: 'University of Stirling',
     logo: `${process.env.PUBLIC_URL}/Logos/UniOfStirling-logo.png`,
     date: '2015 – 2019',
+    highlights: [
+      'Semester abroad at [University name]',
+      'Relevant modules: [Module names]',
+      'Dissertation: [Dissertation title]',
+    ],
   },
 ]
+
 
 const skills = [
   // skills can be added or removed
