@@ -75,18 +75,17 @@ const education = [
   {
     id: 'university',
     type: 'University',
-    qualification: 'Degree Title',
-    institution: 'University Name',
-    date: 'YYYY – YYYY',
-    grade: 'Degree Classification',
+    qualification: 'MSc in Business with Marketing Management',
+    institution: 'Northumbria University',
+    date: '2019 – 2020',
+    grade: 'MSc with distinction',
   },
   {
     id: 'university',
     type: 'university',
-    qualification: 'Degree Title',
-    institution: 'Institution Name',
-    date: 'YYYY – YYYY',
-    grade: 'Subjects and Grades',
+    qualification: 'BSc (Hons) Environmental Geography',
+    institution: 'University of Stirling',
+    date: '2015 – 2019',
   },
 ]
 
