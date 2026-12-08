@@ -44,6 +44,14 @@ const Education = () => {
               </p>
             )}
 
+            {item.highlights?.length > 0 && (
+              <ul className='education__highlights'>
+                {item.highlights.map((highlight, index) => (
+                  <li key={index}>{highlight}</li>
+                ))}
+              </ul>
+            )}
+
           </article>
         ))}
       </div>
