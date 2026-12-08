@@ -1,0 +1,109 @@
+view.seasonal-message {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  width: max-content;
+  max-width: calc(100% - 32px);
+  padding: 1rem 1.5rem;
+  box-sizing: border-box;
+
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+
+  color: #ffffff;
+  z-index: 9999;
+
+  animation: seasonalMessage 6s ease-in-out forwards;
+}
+
+/* Christmas colours */
+.seasonal-message.christmas {
+  background: linear-gradient(135deg, #163d29, #34764c);
+}
+
+/* New Year colours */
+.seasonal-message.newyear {
+  background: linear-gradient(135deg, #601f2a, #9e414c);
+}
+
+.seasonal-message__emoji {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.seasonal-message__content h3 {
+  color: #ffffff;
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+
+.seasonal-message__content p {
+  color: #ffffff;
+  font-size: 0.85rem;
+}
+
+.seasonal-message__close {
+  color: #ffffff;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin-left: 0.5rem;
+  flex-shrink: 0;
+}
+
+/* Entrance and exit animation */
+@keyframes seasonalMessage {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -30px);
+  }
+
+  10% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+
+  90% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -30px);
+  }
+}
+
+/* Mobile styling */
+@media (max-width: 600px) {
+  .seasonal-message {
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .seasonal-message__emoji {
+    font-size: 1.5rem;
+  }
+
+  .seasonal-message__content h3 {
+    font-size: 1rem;
+  }
+
+  .seasonal-message__content p {
+    font-size: 0.75rem;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .seasonal-message {
+    animation: none;
+  }
+}
