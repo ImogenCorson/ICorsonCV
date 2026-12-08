@@ -71,6 +71,25 @@ const experience = [
   },
 ]
 
+const education = [
+  {
+    id: 'university',
+    type: 'University',
+    qualification: 'Degree Title',
+    institution: 'University Name',
+    date: 'YYYY – YYYY',
+    grade: 'Degree Classification',
+  },
+  {
+    id: 'university',
+    type: 'university',
+    qualification: 'Degree Title',
+    institution: 'Institution Name',
+    date: 'YYYY – YYYY',
+    grade: 'Subjects and Grades',
+  },
+]
+
 const skills = [
   // skills can be added or removed
   // if there are no skills, Skills section won't show up
@@ -95,4 +114,4 @@ const contact = {
   email: 'imogencorson@yahoo.co.uk',
 }
 
-export { header, about, experience, skills, contact }
+export { header, about, experience, education, skills, contact }
