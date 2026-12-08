@@ -38,12 +38,6 @@ const Education = () => {
               {item.date}
             </p>
 
-            {item.grade && (
-              <p className='education__grade'>
-                {item.grade}
-              </p>
-            )}
-
             {item.highlights && item.highlights.length > 0 && (
               <ul className='education__highlights'>
                 {item.highlights.map((highlight) => (
