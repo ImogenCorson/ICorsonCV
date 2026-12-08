@@ -16,8 +16,10 @@ const App = () => {
 
   return (
     <div id='top' className={`${themeName} app`}>
-      <Background />
-
+      <div className='background-layer' aria-hidden='true'>
+        <Background />
+      </div>
+      
       <SeasonalMessage />
       
       <Header />
