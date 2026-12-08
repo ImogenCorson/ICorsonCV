@@ -1,6 +1,3 @@
-
-import SchoolIcon from '@material-ui/icons/School'
-import MenuBookIcon from '@material-ui/icons/MenuBook'
 import { education } from '../../portfolio'
 import './Education.css'
 
@@ -22,6 +19,15 @@ const Education = () => {
                 <MenuBookIcon />
               )}
             </div>
+
+{item.logo && (
+  <div className='education__logo'>
+    <img
+      src={item.logo}
+      alt={`${item.institution} logo`}
+    />
+  </div>
+)}
 
             <p className='education__type'>
               {item.type}
