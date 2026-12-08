@@ -107,7 +107,7 @@ const education = [
 const skills = [
   // skills can be added or removed
   // if there are no skills, Skills section won't show up
-  'SQL'
+  'SQL',
   'UNIX',
   'Python',
   'Hive',
@@ -121,8 +121,8 @@ const skills = [
   'WordPress',
   'SEO',
   'IntelliJ IDEA',
-  'Excel'
-  'Slack'
+  'Excel',
+  'Slack',
   'Teams',
 ]
 
