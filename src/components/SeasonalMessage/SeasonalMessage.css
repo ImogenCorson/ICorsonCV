@@ -52,13 +52,23 @@
 }
 
 .seasonal-message__close {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+
   color: #ffffff;
   background: transparent;
   border: none;
   font-size: 1.5rem;
+  line-height: 1;
   cursor: pointer;
-  margin-left: 0.5rem;
-  flex-shrink: 0;
+  padding: 4px;
+
+  transition: opacity 0.2s ease;
+}
+
+.seasonal-message__close:hover {
+  opacity: 0.65;
 }
 
 /* Entrance and exit animation */
