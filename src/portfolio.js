@@ -39,10 +39,10 @@ const experience = [
       'Add a description of your previous role here.',
     stack: ['Python', 'SQL'],
   },
+  },
   {
-{
-  id: 'role-3',
-  role: 'Marketing Apprentice',
+    id: 'role-3',
+    role: 'Marketing Apprentice',
   company: 'Kalicube',
   logo: `${process.env.PUBLIC_URL}/Logos/Kalicube-logo.png`,
   date: 'July 2020 – October 2020',
