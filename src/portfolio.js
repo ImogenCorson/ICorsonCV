@@ -97,7 +97,7 @@ const education = [
     highlights: [
       'Semester abroad at University of Alaska Fairbanks',
       'Relevant modules: Intro into Geographical Information Systems (GIS)',
-      'Iceland Field Course'
+      'Iceland Field Course',
       'Treasurer for the Snowsports society',
     ],
   },
