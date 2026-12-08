@@ -1,5 +1,6 @@
 import { useContext } from 'react'
 import { ThemeContext } from './contexts/theme'
+import SeasonalMessage from './components/SeasonalMessage/SeasonalMessage'
 import Header from './components/Header/Header'
 import About from './components/About/About'
 import Experience from './components/Experience/Experience'
@@ -16,6 +17,8 @@ const App = () => {
   return (
     <div id='top' className={`${themeName} app`}>
       <Background />
+
+      <SeasonalMessage />
       
       <Header />
 
