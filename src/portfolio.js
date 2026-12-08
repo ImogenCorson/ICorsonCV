@@ -81,7 +81,7 @@ const education = [
     logo: `${process.env.PUBLIC_URL}/Logos/NorthumbriaUniversity-logo.png`,
     date: '2019 – 2020',
     highlights: [
-      'MSc with distinction'
+      'MSc with distinction',
       'Relevant modules: Global Consumers and Marketplaces',
       'NBS Masters Consultancy Project',
       'Programme rep for the Business with Marketing Management society',
