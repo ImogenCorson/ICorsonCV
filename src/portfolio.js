@@ -40,15 +40,31 @@ const experience = [
     stack: ['Python', 'SQL'],
   },
   {
-    id: 'role-3',
-    role: 'Marketing Apprentice',
-    company: 'Kalicube',
-    logo: `${process.env.PUBLIC_URL}/Logos/Kalicube-logo.png`,
-    date: 'July 2020 – October 2020',
-    description:
-      'During my remote, voluntary apprenticeship, I developed practical experience in digital marketing, content creation, search engine optimisation (SEO) and social media management. My primary responsibilities involved transcribing and producing engaging, concise summaries of podcast interviews with internationally recognised digital marketing experts, including Rand Fishkin, Aleyda Solis, Bill Slawski and Ryan Foland. The technical nature of these discussions required independent research, strong analytical skills and the ability to interpret complex industry concepts into accessible, informative content. For each podcast episode, I produced tailored promotional content across Twitter, Facebook and LinkedIn, designed to increase audience engagement and attract new listeners. I also utilised WordLift, an entity-based semantic SEO tool, to optimise individual web pages, enhance search engine visibility and support improvements in Google rankings. This role strengthened my ability to work independently, conduct detailed research and adapt written content for different audiences and digital platforms.',
-    stack: ['SEO', 'WordPress', 'Wordlift', 'Transcription', 'Social media management', 'Content creation','Google Analytics'],
-  },
+{
+  id: 'role-3',
+  role: 'Marketing Apprentice',
+  company: 'Kalicube',
+  logo: `${process.env.PUBLIC_URL}/Logos/Kalicube-logo.png`,
+  date: 'July 2020 – October 2020',
+  description: `During my remote, voluntary apprenticeship, I gained practical experience in digital marketing, content creation, search engine optimisation (SEO) and social media management. My primary responsibilities involved transcribing and producing engaging summaries of podcast interviews with internationally recognised digital marketing experts, including Rand Fishkin, Aleyda Solis, Bill Slawski and Ryan Foland.
+
+The technical nature of these discussions required independent research, analytical thinking and the ability to communicate complex industry concepts through accessible content.
+
+I produced tailored promotional content across Twitter, Facebook and LinkedIn to encourage audience engagement, alongside utilising WordLift, an entity-based semantic SEO tool, to optimise web pages and improve search visibility.`,
+  stack: [
+    'SEO',
+    'WordPress',
+    'WordLift',
+    'Transcription',
+    'Social Media Management',
+    'Content Creation',
+    'Google Analytics',
+    'Digital Research',
+    'Copywriting',
+    'Semantic SEO',
+    'Analytical Thinking',
+  ],
+},
     {
     id: 'role-4',
     role: 'Sales Advisor',
@@ -57,7 +73,14 @@ const experience = [
     date: 'October 2019 – January 2020',
     description:
       'During my employment as a Seasonal Sales Advisor at The White Company in Newcastle, I gained valuable experience in premium retail, customer relationship management, sales and stock control. Working within a fast-paced retail environment during the busy seasonal period, I consistently delivered a personalised and attentive customer experience in line with the company\'s high standards and luxury brand identity. My responsibilities included developing comprehensive product knowledge across clothing, home fragrances, homeware and seasonal collections, enabling me to provide informed recommendations and advice tailored to individual customer needs. I utilised Electronic Data Capture (EDC) systems to accurately record customer information and facilitate home delivery orders for products unavailable in-store, ensuring a seamless customer experience. I was also responsible for maintaining high standards of visual presentation, replenishing merchandise, monitoring stock levels and communicating inventory requirements to management to support effective stock control. Throughout my employment, I maintained a professional, enthusiastic and approachable demeanour, adapting my communication style to suit a diverse customer base. This role strengthened my interpersonal, organisational and consultative selling skills, alongside my ability to demonstrate commercial awareness, attention to detail and adaptability within a demanding retail environment.',
-    stack: ['Sales', 'Electronic Data Capture', 'Customer satisfaction', 'Retail', 'Product/Service knowledge', 'Target driven'],
+    stack: [
+      'Sales', 
+      'Electronic Data Capture', 
+      'Customer satisfaction', 
+      'Retail', 
+      'Product/Service knowledge', 
+      'Target driven',
+    ],
   },
       {
     id: 'role-5',
