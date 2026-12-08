@@ -46,8 +46,8 @@ const Education = () => {
 
             {item.highlights?.length > 0 && (
               <ul className='education__highlights'>
-                {item.highlights.map((highlight, index) => (
-                  <li key={index}>{highlight}</li>
+                {item.highlights.map((highlight) => (
+                  <li key={highlight}>{highlight}</li>
                 ))}
               </ul>
             )}
