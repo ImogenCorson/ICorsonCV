@@ -4,6 +4,7 @@ import SeasonalMessage from './components/SeasonalMessage/SeasonalMessage'
 import Header from './components/Header/Header'
 import About from './components/About/About'
 import Experience from './components/Experience/Experience'
+import Education from './components/Education/Education'
 import Skills from './components/Skills/Skills'
 import ScrollToTop from './components/ScrollToTop/ScrollToTop'
 import Contact from './components/Contact/Contact'
@@ -29,6 +30,7 @@ return (
       <main>
         <About />
         <Experience />
+        <Education />
         <Skills />
         <Contact />
       </main>
