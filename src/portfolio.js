@@ -82,9 +82,9 @@ const education = [
     date: '2019 – 2020',
     grade: 'MSc with distinction',
     highlights: [
-      'Relevant modules: [Module names]',
-      'Dissertation: [Dissertation title]',
-      'Academic achievements: [Details]',
+      'Relevant modules: Global Consumers and Marketplaces',
+      'NBS Masters Consultancy Project',
+      'Programme rep for the Business with Marketing Management society',
     ],
   },
   {
@@ -95,9 +95,10 @@ const education = [
     logo: `${process.env.PUBLIC_URL}/Logos/UniOfStirling-logo.png`,
     date: '2015 – 2019',
     highlights: [
-      'Semester abroad at [University name]',
-      'Relevant modules: [Module names]',
-      'Dissertation: [Dissertation title]',
+      'Semester abroad at University of Alaska Fairbanks',
+      'Relevant modules: Intro into Geographical Information Systems (GIS)',
+      'Iceland Field Course'
+      'Treasurer for the Snowsports society',
     ],
   },
 ]
