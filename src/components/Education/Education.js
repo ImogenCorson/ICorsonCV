@@ -1,3 +1,4 @@
+
 import { education } from '../../portfolio'
 import './Education.css'
 
@@ -12,22 +13,14 @@ const Education = () => {
         {education.map((item) => (
           <article className='education__card' key={item.id}>
 
-            <div className='education__icon'>
-              {item.type === 'University' ? (
-                <SchoolIcon />
-              ) : (
-                <MenuBookIcon />
-              )}
-            </div>
-
-{item.logo && (
-  <div className='education__logo'>
-    <img
-      src={item.logo}
-      alt={`${item.institution} logo`}
-    />
-  </div>
-)}
+            {item.logo && (
+              <div className='education__logo'>
+                <img
+                  src={item.logo}
+                  alt={`${item.institution} logo`}
+                />
+              </div>
+            )}
 
             <p className='education__type'>
               {item.type}
