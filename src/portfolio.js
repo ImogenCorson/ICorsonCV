@@ -62,7 +62,7 @@ const experience = [
       {
     id: 'role-5',
     role: 'Head bar & Staffing Managers Assistant',
-    company: 'The White Company',
+    company: 'Newcastle Racecourse',
     logo: `${process.env.PUBLIC_URL}/Logos/NewcastleRacecourse-logo.png`,
     date: 'July 2016 – October 2019',
     description:
