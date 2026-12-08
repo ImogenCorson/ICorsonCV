@@ -14,14 +14,16 @@ import './App.css'
 const App = () => {
   const [{ themeName }] = useContext(ThemeContext)
 
-  return (
-    <div id='top' className={`${themeName} app`}>
-      <div className='background-layer' aria-hidden='true'>
-        <Background />
-      </div>
-      
+return (
+  <div id='top' className={`${themeName} app`}>
+
+    <div className='background-layer' aria-hidden='true'>
+      <Background />
+    </div>
+
+    <div className='page-content'>
       <SeasonalMessage />
-      
+
       <Header />
 
       <main>
@@ -34,7 +36,9 @@ const App = () => {
       <ScrollToTop />
       <Footer />
     </div>
-  )
+
+  </div>
+)
 }
 
 export default App
