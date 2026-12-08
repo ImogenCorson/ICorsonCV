@@ -49,6 +49,26 @@ const experience = [
       'The unpaid remote apprenticeship role required writing summaries of interviews with digital marketing experts such as Rand Fishkin, Aleyda Solis, Bill Slawski, Ryan Foland and many others. They were very knowledgeable of their field which demanded understanding and research whilst transcribing the podcasts, to create concise summaries. For each podcast Imogen had to create a social media post for Twitter, Facebook and LinkedIn to entice new listeners. Using Wordlift, an entity-based semantics tool, there was also the task of improving rankings in Google and improving each web pages SEO.',
     stack: ['SEO', 'WordPress', 'Wordlift', 'Transcription', 'Social media management', 'Content creation'],
   },
+    {
+    id: 'role-4',
+    role: 'Sales Advisor',
+    company: 'The White Company',
+    logo: `${process.env.PUBLIC_URL}/Logos/TheWhiteCompany-logo.png`,
+    date: 'October 2019 – January 2020',
+    description:
+      'Worked as a seasonal Sales Advisor at The White Company in Newcastle whilst studying for masters.',
+    stack: ['Sales', 'Electronic Data Capture', 'Customer satisfaction', 'Retail', 'Product/Service knowledge', 'Target driven'],
+  },
+      {
+    id: 'role-5',
+    role: 'Head bar & Staffing Managers Assistant',
+    company: 'The White Company',
+    logo: `${process.env.PUBLIC_URL}/Logos/NewcastleRacecourse-logo.png`,
+    date: 'July 2016 – October 2019',
+    description:
+      'Worked as a seasonal Sales Advisor at The White Company in Newcastle whilst studying for masters.',
+    stack: ['Excel'],
+  },
 ]
 
 const skills = [
