@@ -45,6 +45,7 @@
 
 .experience__description {
   line-height: 1.7;
+  white-space: pre-line;
 }
 
 .experience__stack {
