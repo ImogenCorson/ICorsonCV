@@ -40,6 +40,8 @@ const experience = [
       'GitHub',
       'IntelliJ IDEA',
       'PuTTY',
+      'Jira',
+      'Confluence',
       'AI Literacy',
       'AI Governance',
       'Deployment Automation',
@@ -82,6 +84,7 @@ const experience = [
       'Scrum',
       'In-Memory Data Processing',
       'Teamwork',
+      'Team',
 ],
   },
   {
@@ -104,6 +107,7 @@ const experience = [
       'Copywriting',
       'Semantic SEO',
       'Analytical Thinking',
+      'Slack',
     ],
   },
   {
@@ -178,26 +182,53 @@ const education = [
   },
 ]
 
+
 const skills = [
-  // skills can be added or removed
-  // if there are no skills, Skills section won't show up
-  'SQL',
-  'UNIX',
-  'Python',
-  'Hive',
-  'Hadoop',
-  'Apache Spark',
-  'Jira',
-  'Confluence',
-  'Agile Project Leadership',
-  'Git',
-  'CI/CD',
-  'WordPress',
-  'SEO',
-  'IntelliJ IDEA',
-  'Excel',
-  'Slack',
-  'Teams',
+  {
+    category: 'Technical & Analytical',
+    items: [
+      'Data Engineering',
+      'Data Analytics',
+      'SQL',
+      'Python',
+      'Microsoft Excel',
+      'Big Data',
+      'Apache Spark',
+      'Hadoop',
+      'Hive',
+      'Unix',
+      'Git & GitHub',
+      'CI/CD & Deployment Automation',
+      'Microsoft Azure',
+    ],
+  },
+  {
+    category: 'Marketing & Commercial',
+    items: [
+      'Digital Marketing',
+      'Commercial Awareness',
+      'Consumer Behaviour',
+      'SEO',
+      'WordPress',
+      'Content Creation',
+      'Social Media Management',
+      'Brand Representation',
+      'Customer Relationship Management',
+    ],
+  },
+  {
+    category: 'Leadership & Professional',
+    items: [
+      'Project Leadership',
+      'Team Leadership',
+      'Project Delivery',
+      'Cross-Cultural Communication',
+      'Analytical Thinking',
+      'Problem Solving',
+      'Agile Methodologies',
+      'Presentation Skills',
+    ],
+  },
 ]
 
 const interests = [
