@@ -41,7 +41,7 @@ const experience = [
       'IntelliJ IDEA',
       'PuTTY',
       'AI Literacy',
-      'AI Governance'
+      'AI Governance',
       'Deployment Automation',
       'Technical Leadership',
       'Project Delivery',
