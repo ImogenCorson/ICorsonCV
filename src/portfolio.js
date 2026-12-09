@@ -44,7 +44,7 @@ const experience = [
     logo: `${process.env.PUBLIC_URL}/Logos/FDM-logo.png`,
     date: 'May 2021 – Present',
     description:
-      'Add a description of your previous role here.',
+      'In 2021, I joined FDM Group\'s graduate programme, specialising in the Data Engineering pathway. Through an intensive, structured training programme, I developed a strong technical foundation in software development, database management, cloud computing and big data engineering. My training encompassed a range of programming languages and technologies, including Python, SQL, Java, Unix, VBA, Microsoft Azure and advanced Microsoft Excel. I developed an understanding of fundamental data engineering principles, including data processing, querying, in-memory processing and statistical analysis, alongside web application design. Through practical exercises and end-to-end development projects, I gained experience in applying technical concepts to business-oriented challenges, strengthening my analytical and problem-solving capabilities. The programme also introduced me to industry-standard working practices, including the Software Development Life Cycle (SDLC), Agile methodologies and Scrum, fostering an understanding of collaborative and iterative project delivery. In addition to my technical training, I developed essential professional competencies in communication, presentation, teamwork and stakeholder engagement. This experience provided the foundations for my career in technology, equipping me with the technical knowledge, adaptability and professional confidence required to transition into a consultancy environment.',
     stack: [
       'SQL', 
       'Python',
@@ -66,6 +66,11 @@ const experience = [
       'Presentation Skills',
       'Professional Communication',
       'Project Delivery',
+      'Software Development Life Cycle (SDLC)',
+      'Agile Methodologies',
+      'Scrum',
+      'In-Memory Data Processing',
+      'Teamwork',
 ],
   },
   {
