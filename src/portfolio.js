@@ -33,6 +33,8 @@ const experience = [
       'SQL',
       'React',
       'TypeScript',
+      'AI Literacy',
+      'AI Governance',
     ],
   },
   {
