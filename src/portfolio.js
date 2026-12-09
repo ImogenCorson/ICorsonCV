@@ -157,9 +157,54 @@ const skills = [
   'Teams',
 ]
 
+const interests = [
+  {
+    id: 'reading',
+    title: 'Reading',
+    icon: 'book',
+    description:
+      'I enjoy discovering new perspectives through fiction and non-fiction.',
+  },
+  {
+    id: 'outdoors',
+    title: 'Hiking & Outdoors',
+    icon: 'mountain',
+    description:
+      'I love exploring new trails and spending time surrounded by nature.',
+  },
+  {
+    id: 'photography',
+    title: 'Photography',
+    icon: 'camera',
+    description:
+      'I enjoy capturing everyday moments, landscapes and interesting details.',
+  },
+  {
+    id: 'travel',
+    title: 'Travel & Culture',
+    icon: 'globe',
+    description:
+      'Exploring new places and experiencing different cultures.',
+  },
+  {
+    id: 'cooking',
+    title: 'Cooking',
+    icon: 'food',
+    description:
+      'I enjoy experimenting with new recipes and trying different cuisines.',
+  },
+  {
+    id: 'creative',
+    title: 'Creative Projects',
+    icon: 'palette',
+    description:
+      'I enjoy exploring creative ideas and learning new practical skills.',
+  },
+]
+
 const contact = {
   // email is optional - if left empty Contact section won't show up
   email: 'imogencorson@yahoo.co.uk',
 }
 
-export { header, about, experience, education, skills, contact }
+export { header, about, experience, education, skills, interests, contact }
