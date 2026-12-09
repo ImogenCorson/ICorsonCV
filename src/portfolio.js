@@ -159,6 +159,27 @@ const skills = [
 
 const interests = [
   {
+    id: 'tennis',
+    title: 'Tennis',
+    icon: 'tennis',
+    description:
+      'I enjoy playing tennis as a way to stay active, improve my technique and unwind.',
+  },
+  {
+    id: 'skiing',
+    title: 'Skiing',
+    icon: 'skiing',
+    description:
+      'I enjoy spending time in the mountains, exploring new ski resorts and challenging myself on the slopes.',
+  },
+  {
+    id: 'pottery',
+    title: 'Pottery',
+    icon: 'pottery',
+    description:
+      'I enjoy working with clay, exploring my creativity and creating unique handmade pieces.',
+  },
+  {
     id: 'reading',
     title: 'Reading',
     icon: 'book',
