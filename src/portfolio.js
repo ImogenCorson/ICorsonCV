@@ -55,7 +55,7 @@ const experience = [
     location: 'London, UK · Hybrid',
     logo: `${process.env.PUBLIC_URL}/Logos/FDM-logo.png`,
     date: 'May 2021 – Present',
-    description: 'Following my master's degree, I joined FDM Group\'s graduate programme, specialising in Data Engineering. Through structured technical training, I developed a foundation in software development, database management, cloud computing and big data engineering. My training encompassed Python, SQL, Java, Unix, VBA, Microsoft Azure and advanced Excel, alongside data processing, statistical analysis and web application design. Practical exercises and end-to-end projects enabled me to apply these skills to business-oriented challenges. The programme also introduced me to the Software Development Life Cycle (SDLC), Agile methodologies and Scrum, whilst strengthening my professional communication, presentation and problem-solving skills. This experience established the technical and professional foundations for my subsequent consultancy career.',
+    description: 'Following my master\'s degree, I joined FDM Group\'s graduate programme, specialising in Data Engineering. Through structured technical training, I developed a foundation in software development, database management, cloud computing and big data engineering. My training encompassed Python, SQL, Java, Unix, VBA, Microsoft Azure and advanced Excel, alongside data processing, statistical analysis and web application design. Practical exercises and end-to-end projects enabled me to apply these skills to business-oriented challenges. The programme also introduced me to the Software Development Life Cycle (SDLC), Agile methodologies and Scrum, whilst strengthening my professional communication, presentation and problem-solving skills. This experience established the technical and professional foundations for my subsequent consultancy career.',
     stack: [
       'SQL', 
       'Python',
@@ -114,7 +114,7 @@ const experience = [
     logo: `${process.env.PUBLIC_URL}/Logos/TheWhiteCompany-logo.png`,
     date: 'October 2019 – January 2020',
     description:
-      'As a Seasonal Sales Advisor at The White Company, I developed experience in premium retail, consultative selling, customer relationship management and stock control. I delivered personalised customer service in line with the company\'s luxury brand identity, using detailed product knowledge across clothing, home fragrances, homeware and seasonal collections to provide informed recommendations. My responsibilities included using Electronic Data Capture (EDC) systems to record customer information and facilitate home delivery orders, maintaining visual presentation standards, replenishing merchandise and monitoring stock availability. This role strengthened my understanding of consumer behaviour, brand representation and commercial awareness, alongside my interpersonal and organisational skills.'
+      'As a Seasonal Sales Advisor at The White Company, I developed experience in premium retail, consultative selling, customer relationship management and stock control. I delivered personalised customer service in line with the company\'s luxury brand identity, using detailed product knowledge across clothing, home fragrances, homeware and seasonal collections to provide informed recommendations. My responsibilities included using Electronic Data Capture (EDC) systems to record customer information and facilitate home delivery orders, maintaining visual presentation standards, replenishing merchandise and monitoring stock availability. This role strengthened my understanding of consumer behaviour, brand representation and commercial awareness, alongside my interpersonal and organisational skills.',
     stack: [
       'Consultative Selling',
       'Customer Relationship Management',
@@ -158,7 +158,7 @@ const education = [
     highlights: [
       'Graduated with distinction',
       'Relevant module: Global Consumers and Marketplaces',
-      'Newcastle Business School Master's Consultancy Project',
+      'Newcastle Business School Master\'s Consultancy Project',
       'Programme Representative for the Business with Marketing Management society',
     ],
   },
@@ -206,7 +206,7 @@ const interests = [
     title: 'Tennis',
     icon: 'tennis',
     description:
-      'I enjoy playing tennis both socially and competitively, representing my local club\' Ladies\' First Team in leagues across the North East. My achievements include winning the Mixed Doubles Plate three times and subsequently winning the Mixed Doubles Cup in 2026.',
+      'I enjoy playing tennis both socially and competitively, representing my local club\'s Ladies\' First Team in leagues across the North East. My achievements include winning the Mixed Doubles Plate three times and subsequently winning the Mixed Doubles Cup in 2026.',
   },
   {
     id: 'skiing',
