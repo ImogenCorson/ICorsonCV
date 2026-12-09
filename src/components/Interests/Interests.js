@@ -1,3 +1,4 @@
+import SkiingIcon from '@material-ui/icons/AcUnit
 import MenuBookIcon from '@material-ui/icons/MenuBook'
 import TerrainIcon from '@material-ui/icons/Terrain'
 import CameraAltIcon from '@material-ui/icons/CameraAlt'
