@@ -24,8 +24,8 @@ const PotteryIcon = () => (
 )
 
 const icons = {
-  skiing: AcUnit,
-  tennis: SportsTennis,
+  skiing: AcUnitIcon,
+  tennis: SportsTennisIcon,
   pottery: PotteryIcon,
   book: MenuBookIcon,
   mountain: TerrainIcon,
