@@ -227,7 +227,7 @@ const interests = [
     title: 'Travel & Culture',
     icon: 'globe',
     description:
-      'I have been fortunate to travel extensively from a young age, both with family and through educational opportunities, and continue to enjoy discovering new destinations, immersing myself in different cultures and embracing local customs. Highlights of my travels include exploring China in 2025 and spending two weeks travelling across Italy by train.',
+      'Having travelled extensively from a young age, I enjoy discovering new destinations, immersing myself in different cultures and experiencing local customs. Highlights of my travels include exploring China in 2025 and spending two weeks travelling across Italy by train. My semester studying in Alaska also provided a memorable opportunity to experience life in a different part of the world.',
   },
 ]
 
