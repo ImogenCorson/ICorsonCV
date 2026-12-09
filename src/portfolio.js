@@ -65,7 +65,7 @@ Working within a globally distributed and multicultural environment, I have coll
     location: 'London, UK · Hybrid',
     logo: `${process.env.PUBLIC_URL}/Logos/FDM-logo.png`,
     date: 'May 2021 – Present',
-    description: `Following my master\'s degree, I joined FDM Group's graduate programme, specialising in Data Engineering. Through structured technical training, I developed a foundation in software development, database management, cloud computing and big data engineering.
+    description: `Following my master's degree, I joined FDM Group's graduate programme, specialising in Data Engineering. Through structured technical training, I developed a foundation in software development, database management, cloud computing and big data engineering.
 
 My training encompassed Python, SQL, Java, Unix, VBA, Microsoft Azure and advanced Excel, alongside data processing, statistical analysis and web application design. Practical exercises and end-to-end projects enabled me to apply these skills to business-oriented challenges.
 
