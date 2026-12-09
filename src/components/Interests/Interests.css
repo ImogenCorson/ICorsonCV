@@ -1,0 +1,113 @@
+/* Section introduction */
+
+.interests__intro {
+  max-width: 600px;
+  margin: -0.5rem auto 2.5rem;
+  text-align: center;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--clr-fg-alt);
+}
+
+/* Interests layout */
+
+.interests__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 2.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: transparent;
+}
+
+/* Individual interest */
+
+.interests__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--shape-3);
+  background-color: transparent;
+}
+
+/* Circular hobby icons */
+
+.interests__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: var(--shape-1);
+  color: var(--clr-primary);
+  transition: transform 0.25s ease,
+              background-color 0.25s ease,
+              color 0.25s ease;
+}
+
+.interests__icon svg {
+  font-size: 1.6rem;
+  background-color: transparent;
+}
+
+/* Subtle hover animation */
+
+.interests__item:hover .interests__icon {
+  transform: translateY(-4px);
+  background-color: var(--clr-primary);
+  color: var(--clr-bg);
+}
+
+/* Interest heading and description */
+
+.interests__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.interests__title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--clr-primary);
+  margin-bottom: 0.4rem;
+}
+
+.interests__description {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--clr-fg);
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+  .interests__grid {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    padding: 0 0.75rem;
+  }
+
+  .interests__icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .interests__intro {
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .interests__icon {
+    transition: none;
+  }
+
+  .interests__item:hover .interests__icon {
+    transform: none;
+  }
+}
