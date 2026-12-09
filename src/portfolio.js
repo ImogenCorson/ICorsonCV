@@ -11,7 +11,7 @@ const about = {
   name: 'Imogen Corson',
   role: 'Full Stack Data Engineer',
   description:
-    'Motivated, adventurous and articulate professional who is confident working in a diverse environment. Happy to work individually or collaboratory as part of a larger team',
+    'I am a motivated, curious and adventurous professional with a multidisciplinary background spanning technology, business, marketing and environmental geography. As a Full Stack Data Engineer, I combine technical expertise with analytical thinking, creativity and strong interpersonal skills. I thrive in collaborative and multicultural environments whilst remaining confident in working independently, leading others and taking ownership of complex challenges. Both professionally and personally, I value continuous learning, new experiences and opportunities to broaden my perspective. I aspire to develop my career within an organisation that champions collaboration, innovation and both professional and personal growth.',
   resume: 'https://Imogen-Corson-CV.netlify.app/',
   social: {
     linkedin: 'https://www.linkedin.com/in/imogen-corson-846979106/',
