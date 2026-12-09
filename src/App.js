@@ -6,6 +6,7 @@ import About from './components/About/About'
 import Experience from './components/Experience/Experience'
 import Education from './components/Education/Education'
 import Skills from './components/Skills/Skills'
+import Interests from './components/Interests/Interests'
 import ScrollToTop from './components/ScrollToTop/ScrollToTop'
 import Contact from './components/Contact/Contact'
 import Footer from './components/Footer/Footer'
@@ -32,6 +33,7 @@ return (
         <Experience />
         <Education />
         <Skills />
+        <Interests />
         <Contact />
       </main>
 
