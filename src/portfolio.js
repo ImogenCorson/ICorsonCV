@@ -163,28 +163,28 @@ const interests = [
     title: 'Tennis',
     icon: 'tennis',
     description:
-      'I enjoy playing tennis as a way to stay active, improve my technique and unwind.',
+      'I enjoy playing tennis both socially and competitively, representing my local club\' Ladies\' First Team in leagues across the North East. My achievements include winning the Mixed Doubles Plate three times and subsequently winning the Mixed Doubles Cup in 2026.',
   },
   {
     id: 'skiing',
     title: 'Skiing',
     icon: 'skiing',
     description:
-      'I enjoy spending time in the mountains, exploring new ski resorts and challenging myself on the slopes.',
+      'Having skied for most of my life, I enjoy the combination of physical and mental challenges that the sport presents. Navigating unfamiliar ski areas requires spatial awareness, route planning and adaptability to changing conditions.',
   },
   {
     id: 'pottery',
     title: 'Pottery',
     icon: 'pottery',
     description:
-      'I enjoy working with clay, exploring my creativity and creating unique handmade pieces.',
+      'I am fortunate to share my passion for pottery with my 97-year-old great-aunt, a sculptor and artist who encourages me to develop my own creations from concept to completion. It provides a wonderful creative outlet, allowing me to design and produce everything from functional ceramics to decorative ornaments and wall art.',
   },
   {
     id: 'travel',
     title: 'Travel & Culture',
     icon: 'globe',
     description:
-      'Exploring new places and experiencing different cultures.',
+      'I have been fortunate to travel extensively from a young age, both with family and through educational opportunities, and continue to enjoy discovering new destinations, immersing myself in different cultures and embracing local customs. Highlights of my travels include exploring China in 2025 and spending two weeks travelling across Italy by train.',
   },
 ]
 
