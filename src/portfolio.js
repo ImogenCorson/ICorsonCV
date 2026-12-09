@@ -18,7 +18,7 @@ I thrive in diverse, multicultural environments and am equally confident working
 My professional interests extend beyond technology, with a particular interest in marketing, merchandising and licensing. I am keen to explore opportunities that allow me to combine my analytical, commercial and creative capabilities within an organisation that values collaboration, innovation and both professional and personal development.`,
   resume: 'https://Imogen-Corson-CV.netlify.app/',
   social: {
-    linkedin: 'https://www.linkedin.com/in/imogen-corson-846979106/',
+    linkedin: 'https://www.linkedin.com/in/imogen-corson/',
     github: 'https://github.com/ImogenCorson/',
   },
 }
