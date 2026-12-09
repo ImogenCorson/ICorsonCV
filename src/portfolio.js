@@ -31,12 +31,21 @@ const experience = [
     description:
       'As a Full Stack Engineer at HSBC, I have developed extensive experience in enterprise-scale data engineering, deployment automation, project delivery and technical leadership within a global financial services environment. My primary responsibilities involve the ingestion and egress of large-scale data assets across UAT and prod environments, predominantly within wholesale banking, alongside exposure to retail banking data. I utilise proprietary technologies such as Juniper to facilitate efficient and reliable data movement between systems, alongside development and version control tools including IntelliJ IDEA, GitHub and PuTTY for code development, repository management and remote server operations. I have implemented CI/CD practices using Jenkins and Ansible to automate script deployments, streamline operational processes and improve deployment consistency. Throughout my employment, I have collaborated across multiple engineering teams, contributing to and leading complex technical projects of varying scope and duration, ranging from shorter-term initiatives to large-scale projects spanning up to a year. Taking on senior engineering responsibilities within these projects, I have provided technical direction, coordinated engineering activities and supported colleagues in the successful delivery of project objectives. Working within a globally distributed and multicultural environment, I have collaborated extensively with colleagues across China, India, Poland, Canada and other international locations. This has strengthened my ability to navigate linguistic and cultural differences, adapt my communication style and establish effective working relationships across geographical and organisational boundaries. This experience has further developed my technical expertise, leadership capabilities, cultural awareness and ability to take ownership of complex engineering initiatives within a highly regulated enterprise environment.',
     stack: [
-      'Python',
       'SQL',
-      'React',
-      'TypeScript',
+      'Unix',
+      'Python',
+      'Jenkins',
+      'Ansible',
+      'CI/CD',
+      'GitHub',
+      'IntelliJ IDEA',
+      'PuTTY',
       'AI Literacy',
-      'AI Governance',
+      'AI Governance'
+      'Deployment Automation',
+      'Technical Leadership',
+      'Project Delivery',
+      'Cross-Cultural Communication',
     ],
   },
   {
@@ -147,10 +156,10 @@ const education = [
     logo: `${process.env.PUBLIC_URL}/Logos/NorthumbriaUniversity-logo.png`,
     date: '2019 – 2020',
     highlights: [
-      'MSc with distinction',
-      'Relevant modules: Global Consumers and Marketplaces',
-      'NBS Masters Consultancy Project',
-      'Programme rep for the Business with Marketing Management society',
+      'Graduated with distinction',
+      'Relevant module: Global Consumers and Marketplaces',
+      'Newcastle Business School Master's Consultancy Project',
+      'Programme Representative for the Business with Marketing Management society',
     ],
   },
   {
@@ -161,10 +170,10 @@ const education = [
     logo: `${process.env.PUBLIC_URL}/Logos/UniOfStirling-logo.png`,
     date: '2015 – 2019',
     highlights: [
-      'Semester abroad at University of Alaska Fairbanks',
-      'Relevant modules: Intro into Geographical Information Systems (GIS)',
-      'Iceland Field Course',
-      'Treasurer for the Snowsports society',
+      'Semester abroad at the University of Alaska Fairbanks',
+      'Relevant module: Introduction to Geographic Information Systems (GIS)',
+      'Academic field course in Iceland',
+      'Treasurer of the Snowsports Society',
     ],
   },
 ]
@@ -204,7 +213,7 @@ const interests = [
     title: 'Skiing',
     icon: 'skiing',
     description:
-      'Having skied for most of my life, I enjoy the combination of physical and mental challenges that the sport presents. Navigating unfamiliar ski areas requires spatial awareness, route planning and adaptability to changing conditions.',
+      'Having skied for most of my life, I enjoy the sense of adventure and the physical and mental challenges the sport presents. I particularly enjoy exploring unfamiliar ski areas, developing my technique and experiencing new mountain environments.',
   },
   {
     id: 'pottery',
