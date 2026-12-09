@@ -11,8 +11,11 @@ const about = {
   name: 'Imogen Corson',
   role: 'Technology, Business & Marketing Professional',
   openToWork: true,
-  description:
-    'I am a motivated, curious and adventurous professional with a multidisciplinary background spanning technology, business and marketing. My experience combines technical expertise and analytical thinking with commercial awareness, creativity and strong interpersonal skills. I thrive in diverse, multicultural environments and am equally confident working independently, collaborating with others and taking ownership of complex challenges. I approach new opportunities with an open mind and a genuine enthusiasm for learning. My professional interests extend beyond technology, with a particular interest in marketing, merchandising and licensing. I am keen to explore opportunities that allow me to combine my analytical, commercial and creative capabilities within an organisation that values collaboration, innovation and both professional and personal development.',
+  description: `I am a motivated, curious and adventurous professional with a multidisciplinary background spanning technology, business and marketing. My experience combines technical expertise and analytical thinking with commercial awareness, creativity and strong interpersonal skills.
+
+I thrive in diverse, multicultural environments and am equally confident working independently, collaborating with others and taking ownership of complex challenges. I approach new opportunities with an open mind and a genuine enthusiasm for learning.
+
+My professional interests extend beyond technology, with a particular interest in marketing, merchandising and licensing. I am keen to explore opportunities that allow me to combine my analytical, commercial and creative capabilities within an organisation that values collaboration, innovation and both professional and personal development.`,
   resume: 'https://Imogen-Corson-CV.netlify.app/',
   social: {
     linkedin: 'https://www.linkedin.com/in/imogen-corson-846979106/',
