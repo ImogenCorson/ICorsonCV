@@ -16,7 +16,7 @@ const about = {
 I thrive in diverse, multicultural environments and am equally confident working independently, collaborating with others and taking ownership of complex challenges. I approach new opportunities with an open mind and a genuine enthusiasm for learning.
 
 My professional interests extend beyond technology, with a particular interest in marketing, merchandising and licensing. I am keen to explore opportunities that allow me to combine my analytical, commercial and creative capabilities within an organisation that values collaboration, innovation and both professional and personal development.`,
-  resume: `${process.env.PUBLIC_URL}/Imogen_Corson_CV.pdf`,
+  resume: `${process.env.PUBLIC_URL}/Imogen_Corson_CV_2026.pdf`,
   social: {
     linkedin: 'https://www.linkedin.com/in/imogen-corson/',
     github: 'https://github.com/ImogenCorson/',
