@@ -267,3 +267,202 @@ main {
 .app .interests__intro {
   max-width: 800px;
 }
+
+/* ===================================
+   Mobile and tablet layout
+   =================================== */
+
+@media (max-width: 768px) {
+
+  /* Main page margins */
+
+  .app main,
+  .app .header {
+    width: calc(100% - 32px);
+  }
+
+  .app .header {
+    height: 5em;
+  }
+
+  .app .section {
+    margin-top: 3.5rem;
+  }
+
+  .app .section__title {
+    font-size: 1.65rem;
+    margin-bottom: 1.5rem;
+  }
+
+  /* About section */
+
+  .app main .about {
+    align-items: center;
+    margin-top: 1.5rem;
+    width: 100%;
+  }
+
+  .app .about__header {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 0;
+  }
+
+  .app .about__picture {
+    width: 150px;
+    height: 150px;
+  }
+
+  .app .about__intro {
+    width: 100%;
+    align-items: center;
+  }
+
+  .app .availability-status {
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+
+  .app .about h1 {
+    font-size: 2.2rem;
+    text-align: center;
+    line-height: 1.2;
+  }
+
+  .app .about__role {
+    font-size: 1.25rem;
+    text-align: center;
+    line-height: 1.5;
+    margin-top: 0.8rem;
+  }
+
+  .app .about__desc {
+    width: 100%;
+    max-width: none;
+    font-size: 1rem;
+    line-height: 1.75;
+    text-align: left;
+    margin-top: 1.5rem;
+  }
+
+  .app .about__contact {
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+  }
+
+  /* Experience section */
+
+  .app .experience__timeline {
+    width: 100%;
+    max-width: none;
+    border-left: none;
+    padding-left: 0;
+    margin: 0 auto;
+  }
+
+  .app .experience__item {
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .app .experience__item::before {
+    display: none;
+  }
+
+  .app .experience__header {
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+
+  .app .experience__logo {
+    width: 45px;
+    height: 45px;
+  }
+
+  .app .experience__role {
+    font-size: 1.2rem;
+    line-height: 1.4;
+  }
+
+  .app .experience__company {
+    font-size: 1rem;
+  }
+
+  .app .experience__description {
+    font-size: 1rem;
+    line-height: 1.7;
+    text-align: left;
+    overflow-wrap: anywhere;
+  }
+
+  .app .experience__stack {
+    gap: 0.4rem;
+  }
+
+  .app .experience__stack-item {
+    font-size: 0.8rem;
+    padding: 0.35rem 0.65rem;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  /* Education section */
+
+  .app .education__grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .app .education__card {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .app .education__highlights {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  /* Skills section */
+
+  .app .skills__categories {
+    width: 100%;
+    gap: 2rem;
+  }
+
+  .app .skills__list {
+    width: 100%;
+  }
+
+  .app .skills__list-item {
+    font-size: 0.85rem;
+    padding: 0.6rem 0.9rem;
+    margin: 0.25rem;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  /* Interests section */
+
+  .app .interests__grid {
+    grid-template-columns: 1fr;
+    padding: 0;
+    gap: 0.75rem;
+  }
+
+  .app .interests__item {
+    gap: 0.75rem;
+  }
+
+  .app .interests__icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .app .interests__description {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+}
+
