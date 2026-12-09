@@ -83,11 +83,7 @@ const experience = [
     location: 'Remote',
     logo: `${process.env.PUBLIC_URL}/Logos/Kalicube-logo.png`,
     date: 'July 2020 – October 2020',
-    description: `During my remote, voluntary apprenticeship, I gained practical experience in digital marketing, content creation, search engine optimisation (SEO) and social media management. My primary responsibilities involved transcribing and producing engaging summaries of podcast interviews with internationally recognised digital marketing experts, including Rand Fishkin, Aleyda Solis, Bill Slawski and Ryan Foland.
-
-The technical nature of these discussions required independent research, analytical thinking and the ability to communicate complex industry concepts through accessible content.
-
-I produced tailored promotional content across Twitter, Facebook and LinkedIn to encourage audience engagement, alongside utilising WordLift, an entity-based semantic SEO tool, to optimise web pages and improve search visibility.`,
+    description: `During my remote marketing apprenticeship, I gained practical experience in digital marketing, content creation, search engine optimisation (SEO) and social media management. I transcribed and produced engaging summaries of podcast interviews with internationally recognised digital marketing experts, including Rand Fishkin, Aleyda Solis, Bill Slawski and Ryan Foland. The technical nature of these discussions required independent research and the ability to communicate complex industry concepts through accessible content. I also created tailored promotional content for Twitter, Facebook and LinkedIn to attract new listeners and encourage audience engagement, alongside using WordLift, an entity-based semantic SEO tool, to optimise web pages and enhance search visibility.`,
     stack: [
       'SEO',
       'WordPress',
