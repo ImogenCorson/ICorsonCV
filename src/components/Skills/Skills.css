@@ -1,12 +1,49 @@
-.skills__list {
-  max-width: 450px;
+
+.skills__categories {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  max-width: 850px;
   width: 95%;
   margin: 0 auto;
+}
+
+.skills__category {
+  text-align: center;
+}
+
+.skills__category-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-bottom: 1rem;
+}
+
+.skills__list {
+  max-width: 750px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
+  list-style: none;
 }
 
 .skills__list-item {
-  margin: 0.5em;
+  margin: 0.4em;
+}
+
+@media (max-width: 600px) {
+  .skills__categories {
+    gap: 2rem;
+  }
+
+  .skills__category-title {
+    font-size: 1rem;
+  }
+
+  .skills__list-item {
+    margin: 0.3em;
+  }
 }
