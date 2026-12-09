@@ -24,6 +24,7 @@ const experience = [
     id: 'role-1',
     role: 'Full Stack Data Engineer',
     company: 'HSBC',
+    location: 'London, UK · Hybrid',
     logo: `${process.env.PUBLIC_URL}/Logos/HSBC-logo.png`,
     date: 'July 2021 – Present',
     description:
@@ -41,6 +42,7 @@ const experience = [
     id: 'role-2',
     role: 'Data Engineer',
     company: 'FDM Group',
+    location: 'London, UK · Hybrid',
     logo: `${process.env.PUBLIC_URL}/Logos/FDM-logo.png`,
     date: 'May 2021 – Present',
     description:
@@ -77,6 +79,7 @@ const experience = [
     id: 'role-3',
     role: 'Marketing Apprentice',
     company: 'Kalicube',
+    location: 'Remote',
     logo: `${process.env.PUBLIC_URL}/Logos/Kalicube-logo.png`,
     date: 'July 2020 – October 2020',
     description: `During my remote, voluntary apprenticeship, I gained practical experience in digital marketing, content creation, search engine optimisation (SEO) and social media management. My primary responsibilities involved transcribing and producing engaging summaries of podcast interviews with internationally recognised digital marketing experts, including Rand Fishkin, Aleyda Solis, Bill Slawski and Ryan Foland.
@@ -102,6 +105,7 @@ I produced tailored promotional content across Twitter, Facebook and LinkedIn to
     id: 'role-4',
     role: 'Sales Advisor',
     company: 'The White Company',
+    location: 'Newcastle upon Tyne, UK',
     logo: `${process.env.PUBLIC_URL}/Logos/TheWhiteCompany-logo.png`,
     date: 'October 2019 – January 2020',
     description:
@@ -119,6 +123,7 @@ I produced tailored promotional content across Twitter, Facebook and LinkedIn to
     id: 'role-5',
     role: 'Head bar & Staffing Managers Assistant',
     company: 'Newcastle Racecourse',
+    location: 'Newcastle upon Tyne, UK',
     logo: `${process.env.PUBLIC_URL}/Logos/NewcastleRacecourse-logo.png`,
     date: 'July 2016 – October 2019',
     description:
