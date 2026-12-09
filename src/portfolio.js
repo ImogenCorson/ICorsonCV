@@ -10,6 +10,7 @@ const about = {
   picture: `${process.env.PUBLIC_URL}/images/Imogen-Corson.png`,
   name: 'Imogen Corson',
   role: 'Technology, Business & Marketing Professional',
+  openToWork: true,
   description:
     'I am a motivated, curious and adventurous professional with a multidisciplinary background spanning technology, business, marketing and environmental geography. As a Full Stack Data Engineer, I combine technical expertise with analytical thinking, creativity and strong interpersonal skills. I thrive in collaborative and multicultural environments whilst remaining confident in working independently, leading others and taking ownership of complex challenges. Both professionally and personally, I value continuous learning, new experiences and opportunities to broaden my perspective. I aspire to develop my career within an organisation that champions collaboration, innovation and both professional and personal growth.',
   resume: 'https://Imogen-Corson-CV.netlify.app/',
