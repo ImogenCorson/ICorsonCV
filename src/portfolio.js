@@ -118,6 +118,11 @@ I produced tailored promotional content across Twitter, Facebook and LinkedIn to
       'During my employment at Newcastle Racecourse, I undertook a diverse range of responsibilities across hospitality, staff management, recruitment and administration. I primarily operated as Head Bar Supervisor on race days, overseeing bar operations, coordinating staff and ensuring a high standard of customer service in a fast-paced environment. I also provided hospitality services at private functions, including weddings and specialist events such as gin festivals. Recognised for my approachable nature, reliability and proactive attitude, I was personally selected by the Staffing Manager to provide additional recruitment and administrative support during my university summer breaks. My responsibilities included reviewing CVs, shortlisting suitable candidates for the next stage of recruitment, coordinating staffing allocations for large-scale race days, and maintaining detailed spreadsheets outlining staff placements, roles and supervisory responsibilities. I also assisted with general administrative duties, including managing correspondence, processing staff documentation and providing ongoing operational support to the Staffing Manager.',
     stack: [
       'Excel',
+      'Delegation',
+      'Operational Management',
+      'Multitasking',
+      'Problem Solving',
+      'Team Leadership',
     ],
   },
 ]
