@@ -46,8 +46,7 @@ const experience = [
     location: 'London, UK · Hybrid',
     logo: `${process.env.PUBLIC_URL}/Logos/FDM-logo.png`,
     date: 'May 2021 – Present',
-    description:
-      'Following my master's degree, I joined FDM Group\'s graduate programme, specialising in Data Engineering. Through structured technical training, I developed a foundation in software development, database management, cloud computing and big data engineering. My training encompassed Python, SQL, Java, Unix, VBA, Microsoft Azure and advanced Excel, alongside data processing, statistical analysis and web application design. Practical exercises and end-to-end projects enabled me to apply these skills to business-oriented challenges. The programme also introduced me to the Software Development Life Cycle (SDLC), Agile methodologies and Scrum, whilst strengthening my professional communication, presentation and problem-solving skills. This experience established the technical and professional foundations for my subsequent consultancy career.',
+    description: 'Following my master's degree, I joined FDM Group\'s graduate programme, specialising in Data Engineering. Through structured technical training, I developed a foundation in software development, database management, cloud computing and big data engineering. My training encompassed Python, SQL, Java, Unix, VBA, Microsoft Azure and advanced Excel, alongside data processing, statistical analysis and web application design. Practical exercises and end-to-end projects enabled me to apply these skills to business-oriented challenges. The programme also introduced me to the Software Development Life Cycle (SDLC), Agile methodologies and Scrum, whilst strengthening my professional communication, presentation and problem-solving skills. This experience established the technical and professional foundations for my subsequent consultancy career.',
     stack: [
       'SQL', 
       'Python',
@@ -100,20 +99,23 @@ const experience = [
   },
   {
     id: 'role-4',
-    role: 'Sales Advisor',
+    role: 'Seasonal Sales Advisor',
     company: 'The White Company',
     location: 'Newcastle upon Tyne, UK',
     logo: `${process.env.PUBLIC_URL}/Logos/TheWhiteCompany-logo.png`,
     date: 'October 2019 – January 2020',
     description:
-      'During my employment as a Seasonal Sales Advisor at The White Company in Newcastle, I gained valuable experience in premium retail, customer relationship management, sales and stock control. Working within a fast-paced retail environment during the busy seasonal period, I consistently delivered a personalised and attentive customer experience in line with the company\'s high standards and luxury brand identity. My responsibilities included developing comprehensive product knowledge across clothing, home fragrances, homeware and seasonal collections, enabling me to provide informed recommendations and advice tailored to individual customer needs. I utilised Electronic Data Capture (EDC) systems to accurately record customer information and facilitate home delivery orders for products unavailable in-store, ensuring a seamless customer experience. I was also responsible for maintaining high standards of visual presentation, replenishing merchandise, monitoring stock levels and communicating inventory requirements to management to support effective stock control. Throughout my employment, I maintained a professional, enthusiastic and approachable demeanour, adapting my communication style to suit a diverse customer base. This role strengthened my interpersonal, organisational and consultative selling skills, alongside my ability to demonstrate commercial awareness, attention to detail and adaptability within a demanding retail environment.',
+      'As a Seasonal Sales Advisor at The White Company, I developed experience in premium retail, consultative selling, customer relationship management and stock control. I delivered personalised customer service in line with the company\'s luxury brand identity, using detailed product knowledge across clothing, home fragrances, homeware and seasonal collections to provide informed recommendations. My responsibilities included using Electronic Data Capture (EDC) systems to record customer information and facilitate home delivery orders, maintaining visual presentation standards, replenishing merchandise and monitoring stock availability. This role strengthened my understanding of consumer behaviour, brand representation and commercial awareness, alongside my interpersonal and organisational skills.'
     stack: [
-      'Sales',
+      'Consultative Selling',
+      'Customer Relationship Management',
+      'Consumer Awareness',
+      'Brand Representation',
+      'Stock Control',
+      'Product Knowledge',
       'Electronic Data Capture',
-      'Customer satisfaction',
-      'Retail',
-      'Product/Service knowledge',
-      'Target driven',
+      'Customer Service',
+      'Commercial Awareness',
     ],
   },
   {
