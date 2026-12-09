@@ -1,3 +1,4 @@
+
 import { experience } from '../../portfolio'
 import './Experience.css'
 
@@ -14,7 +15,6 @@ const Experience = () => {
             <p className='experience__date'>{job.date}</p>
 
             <div className='experience__header'>
-
               <img
                 src={job.logo}
                 alt={`${job.company} logo`}
@@ -29,6 +29,12 @@ const Experience = () => {
                 <h4 className='experience__company'>
                   {job.company}
                 </h4>
+
+                {job.location && (
+                  <p className='experience__location'>
+                    {job.location}
+                  </p>
+                )}
               </div>
             </div>
 
