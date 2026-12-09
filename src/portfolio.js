@@ -65,7 +65,11 @@ Working within a globally distributed and multicultural environment, I have coll
     location: 'London, UK · Hybrid',
     logo: `${process.env.PUBLIC_URL}/Logos/FDM-logo.png`,
     date: 'May 2021 – Present',
-    description: 'Following my master\'s degree, I joined FDM Group\'s graduate programme, specialising in Data Engineering. Through structured technical training, I developed a foundation in software development, database management, cloud computing and big data engineering. My training encompassed Python, SQL, Java, Unix, VBA, Microsoft Azure and advanced Excel, alongside data processing, statistical analysis and web application design. Practical exercises and end-to-end projects enabled me to apply these skills to business-oriented challenges. The programme also introduced me to the Software Development Life Cycle (SDLC), Agile methodologies and Scrum, whilst strengthening my professional communication, presentation and problem-solving skills. This experience established the technical and professional foundations for my subsequent consultancy career.',
+    description: `Following my master\'s degree, I joined FDM Group's graduate programme, specialising in Data Engineering. Through structured technical training, I developed a foundation in software development, database management, cloud computing and big data engineering.
+
+My training encompassed Python, SQL, Java, Unix, VBA, Microsoft Azure and advanced Excel, alongside data processing, statistical analysis and web application design. Practical exercises and end-to-end projects enabled me to apply these skills to business-oriented challenges.
+
+The programme also introduced me to the Software Development Life Cycle (SDLC), Agile methodologies and Scrum, whilst strengthening my professional communication, presentation and problem-solving skills. This experience established the technical and professional foundations for my subsequent consultancy career.`,
     stack: [
       'SQL', 
       'Python',
@@ -102,7 +106,9 @@ Working within a globally distributed and multicultural environment, I have coll
     location: 'Remote',
     logo: `${process.env.PUBLIC_URL}/Logos/Kalicube-logo.png`,
     date: 'July 2020 – October 2020',
-    description: `During my remote marketing apprenticeship, I gained practical experience in digital marketing, content creation, search engine optimisation (SEO) and social media management. I transcribed and produced engaging summaries of podcast interviews with internationally recognised digital marketing experts, including Rand Fishkin, Aleyda Solis, Bill Slawski and Ryan Foland. The technical nature of these discussions required independent research and the ability to communicate complex industry concepts through accessible content. I also created tailored promotional content for Twitter, Facebook and LinkedIn to attract new listeners and encourage audience engagement, alongside using WordLift, an entity-based semantic SEO tool, to optimise web pages and enhance search visibility.`,
+    description: `During my remote marketing apprenticeship, I gained practical experience in digital marketing, content creation, search engine optimisation (SEO) and social media management. I transcribed and produced engaging summaries of podcast interviews with internationally recognised digital marketing experts, including Rand Fishkin, Aleyda Solis, Bill Slawski and Ryan Foland. The technical nature of these discussions required independent research and the ability to communicate complex industry concepts through accessible content.
+
+I also created tailored promotional content for Twitter, Facebook and LinkedIn to attract new listeners and encourage audience engagement. In addition, I used WordLift, an entity-based semantic SEO tool, to optimise web pages and enhance search visibility.`,
     stack: [
       'SEO',
       'WordPress',
@@ -125,8 +131,9 @@ Working within a globally distributed and multicultural environment, I have coll
     location: 'Newcastle upon Tyne, UK',
     logo: `${process.env.PUBLIC_URL}/Logos/TheWhiteCompany-logo.png`,
     date: 'October 2019 – January 2020',
-    description:
-      'As a Seasonal Sales Advisor at The White Company, I developed experience in premium retail, consultative selling, customer relationship management and stock control. I delivered personalised customer service in line with the company\'s luxury brand identity, using detailed product knowledge across clothing, home fragrances, homeware and seasonal collections to provide informed recommendations. My responsibilities included using Electronic Data Capture (EDC) systems to record customer information and facilitate home delivery orders, maintaining visual presentation standards, replenishing merchandise and monitoring stock availability. This role strengthened my understanding of consumer behaviour, brand representation and commercial awareness, alongside my interpersonal and organisational skills.',
+    description: `As a Seasonal Sales Advisor at The White Company, I developed experience in premium retail, consultative selling, customer relationship management and stock control. I delivered personalised customer service in line with the company's luxury brand identity, using detailed product knowledge across clothing, home fragrances, homeware and seasonal collections to provide informed recommendations.
+
+My responsibilities included using Electronic Data Capture (EDC) systems to record customer information and facilitate home delivery orders, maintaining visual presentation standards, replenishing merchandise and monitoring stock availability. This role strengthened my understanding of consumer behaviour, brand representation and commercial awareness, alongside my interpersonal and organisational skills.`,
     stack: [
       'Consultative Selling',
       'Customer Relationship Management',
@@ -146,9 +153,10 @@ Working within a globally distributed and multicultural environment, I have coll
     location: 'Newcastle upon Tyne, UK',
     logo: `${process.env.PUBLIC_URL}/Logos/NewcastleRacecourse-logo.png`,
     date: 'July 2016 – October 2019',
-    description:
-      'At Newcastle Racecourse, I undertook responsibilities across hospitality, staff supervision, recruitment and administration. As Head Bar Supervisor on race days, I coordinated staff, oversaw bar operations and maintained high standards of customer service. I also provided hospitality services at weddings and specialist events. Recognised for my reliability, initiative and interpersonal skills, I was personally selected by the Staffing Manager to provide recruitment and administrative support during my university summer breaks. My responsibilities included screening CVs, shortlisting candidates, coordinating staffing allocations for large-scale events, maintaining workforce planning spreadsheets and processing staff documentation. This experience established an early foundation in leadership, organisation and operational management.',
-    stack: [
+    description: `At Newcastle Racecourse, I undertook responsibilities across hospitality, staff supervision, recruitment and administration. As Head Bar Supervisor on race days, I coordinated staff, oversaw bar operations and maintained high standards of customer service. I also provided hospitality services at weddings and specialist events.
+
+Recognised for my reliability, initiative and interpersonal skills, I was personally selected by the Staffing Manager to provide recruitment and administrative support during my university summer breaks. My responsibilities included screening CVs, shortlisting candidates, coordinating staffing allocations for large-scale events, maintaining workforce planning spreadsheets and processing staff documentation. This experience established an early foundation in leadership, organisation and operational management.`,
+   stack: [
       'Excel',
       'Delegation',
       'Operational Management',
