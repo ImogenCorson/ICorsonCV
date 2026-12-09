@@ -191,3 +191,79 @@ main {
     margin-top: 4em;
   }
 }
+
+/* ===================================
+   Wider desktop layout
+   =================================== */
+
+.app main,
+.app .header {
+  max-width: 1200px;
+  width: calc(100% - 48px);
+}
+
+/* About section */
+
+.app .about__header {
+  width: 100%;
+  max-width: 1100px;
+  gap: 3rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.app .about__picture {
+  width: 200px;
+  height: 200px;
+  flex-shrink: 0;
+}
+
+.app .about__intro {
+  flex: 1;
+  min-width: 0;
+  max-width: 850px;
+}
+
+.app .about__desc {
+  max-width: 850px;
+  width: 100%;
+  line-height: 1.75;
+}
+
+/* Experience section */
+
+.app .experience__timeline {
+  max-width: 1050px;
+  width: 100%;
+}
+
+.app .experience__item {
+  padding: 2rem;
+}
+
+/* Education section */
+
+.app .education__grid {
+  max-width: 1050px;
+}
+
+/* Skills section */
+
+.app .skills__categories {
+  max-width: 950px;
+  width: 100%;
+}
+
+.app .skills__list {
+  max-width: 900px;
+}
+
+/* Interests section */
+
+.app .interests__grid {
+  max-width: 1050px;
+}
+
+.app .interests__intro {
+  max-width: 800px;
+}
