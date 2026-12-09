@@ -1,7 +1,7 @@
 
 const header = {
   // all the properties are optional - can be left empty or deleted
-  homepage: 'https://imogen-corson-cv.netlify.app/',
+  homepage: 'https://imogencorson.github.io/ICorsonCV',
   title: 'IC.',
 }
 
