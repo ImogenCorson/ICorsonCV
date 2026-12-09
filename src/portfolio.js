@@ -120,13 +120,13 @@ const experience = [
   },
   {
     id: 'role-5',
-    role: 'Head bar & Staffing Managers Assistant',
+    role: 'Head Bar Supervisor & Staffing Assistant',
     company: 'Newcastle Racecourse',
     location: 'Newcastle upon Tyne, UK',
     logo: `${process.env.PUBLIC_URL}/Logos/NewcastleRacecourse-logo.png`,
     date: 'July 2016 – October 2019',
     description:
-      'During my employment at Newcastle Racecourse, I undertook a diverse range of responsibilities across hospitality, staff management, recruitment and administration. I primarily operated as Head Bar Supervisor on race days, overseeing bar operations, coordinating staff and ensuring a high standard of customer service in a fast-paced environment. I also provided hospitality services at private functions, including weddings and specialist events such as gin festivals. Recognised for my approachable nature, reliability and proactive attitude, I was personally selected by the Staffing Manager to provide additional recruitment and administrative support during my university summer breaks. My responsibilities included reviewing CVs, shortlisting suitable candidates for the next stage of recruitment, coordinating staffing allocations for large-scale race days, and maintaining detailed spreadsheets outlining staff placements, roles and supervisory responsibilities. I also assisted with general administrative duties, including managing correspondence, processing staff documentation and providing ongoing operational support to the Staffing Manager.',
+      'At Newcastle Racecourse, I undertook responsibilities across hospitality, staff supervision, recruitment and administration. As Head Bar Supervisor on race days, I coordinated staff, oversaw bar operations and maintained high standards of customer service. I also provided hospitality services at weddings and specialist events. Recognised for my reliability, initiative and interpersonal skills, I was personally selected by the Staffing Manager to provide recruitment and administrative support during my university summer breaks. My responsibilities included screening CVs, shortlisting candidates, coordinating staffing allocations for large-scale events, maintaining workforce planning spreadsheets and processing staff documentation. This experience established an early foundation in leadership, organisation and operational management.',
     stack: [
       'Excel',
       'Delegation',
