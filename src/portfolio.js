@@ -220,7 +220,7 @@ const interests = [
     title: 'Pottery',
     icon: 'pottery',
     description:
-      'I am fortunate to share my passion for pottery with my 97-year-old great-aunt, a sculptor and artist who encourages me to develop my own creations from concept to completion. It provides a wonderful creative outlet, allowing me to design and produce everything from functional ceramics to decorative ornaments and wall art.',
+      'I am fortunate to share my passion for pottery with my great-aunt, a sculptor and artist who encourages me to develop my own creations from concept to completion. It provides a wonderful creative outlet, allowing me to design and produce everything from functional ceramics to decorative ornaments and wall art.',
   },
   {
     id: 'travel',
